@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>GreenLight — Get the green light</title>
+  <meta name="description" content="GreenLight runs 6 to 8 week hiring programs that connect college students with small and mid-size firms.">
+  <script>
+    (function () {
+      try {
+        var seen = sessionStorage.getItem('gl-lit');
+        var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!seen && !calm) document.documentElement.classList.add('lights-off', 'first-visit');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="states.css">
+  <link rel="stylesheet" href="sections.css">
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-check" viewBox="0 0 16 16"><path d="M3.5 8.4l3 3 6-6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="logo" href="#top" aria-label="GreenLight home">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.5a6.5 6.5 0 0 0-3.9 11.7c.6.5.9 1.1.9 1.8v.5h6V16c0-.7.3-1.3.9-1.8A6.5 6.5 0 0 0 12 2.5Z" fill="currentColor"/>
+          <path d="M9.5 19h5M10.5 21.5h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>GreenLight</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#who">Who it's for</a>
+        <a href="#predictor">Predictor</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__login" href="#apply">Log in</a>
+        <a class="btn btn--primary btn--sm" href="#apply">Apply</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero__ambient glow glow--slow" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Pilot cohorts · DePauw and Indiana</p>
+          <h1>
+            Stop applying in the dark.
+            <span class="h1__lit">Get the green light.</span>
+          </h1>
+          <p class="lede">
+            GreenLight runs 6 to 8 week programs where about 10 students train on a real
+            company project, and the partner company signs a contract to hire 1 to 2 of them
+            as interns.
+          </p>
+          <div class="cta">
+            <a class="btn btn--primary" href="#apply">Apply as a student</a>
+            <a class="btn btn--ghost" href="#companies">Partner as a company</a>
+          </div>
+          <ul class="facts">
+            <li>6 to 8 weeks</li>
+            <li>About 10 students per cohort</li>
+            <li>1 to 2 contracted hires</li>
+          </ul>
+        </div>
+
+        <div class="stage">
+          <div class="lamp">
+            <span class="lamp__cord" aria-hidden="true"></span>
+            <button class="bulb" type="button" aria-label="Switch the light off" aria-pressed="true">
+              <span class="bulb__halo glow" aria-hidden="true"></span>
+              <svg viewBox="0 0 120 150" aria-hidden="true">
+                <defs>
+                  <radialGradient id="glassOn" cx="50%" cy="64%" r="60%">
+                    <stop offset="0" stop-color="#f6fff9"/>
+                    <stop offset=".35" stop-color="#97ffc5"/>
+                    <stop offset=".78" stop-color="#2fe886"/>
+                    <stop offset="1" stop-color="#11a557"/>
+                  </radialGradient>
+                  <linearGradient id="socket" x1="0" x2="1">
+                    <stop offset="0" stop-color="#1b2320"/>
+                    <stop offset=".5" stop-color="#46524c"/>
+                    <stop offset="1" stop-color="#1b2320"/>
+                  </linearGradient>
+                </defs>
+                <rect x="42" y="0" width="36" height="30" rx="5" fill="url(#socket)"/>
+                <path d="M42 9h36M42 16h36M42 23h36" stroke="#0b100e" stroke-width="1.5"/>
+                <g class="bulb__off">
+                  <path d="M40 30c0 10-2 16-8 24-9 12-18 24-18 44 0 26 20 48 46 48s46-22 46-48c0-20-9-32-18-44-6-8-8-14-8-24Z"
+                        fill="rgba(255,255,255,.035)" stroke="rgba(255,255,255,.26)" stroke-width="1.5"/>
+                  <path d="M52 31v40c0 6 3 9 8 9s8-3 8-9V31" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="1.5"/>
+                </g>
+                <g class="bulb__on glow">
+                  <path d="M40 30c0 10-2 16-8 24-9 12-18 24-18 44 0 26 20 48 46 48s46-22 46-48c0-20-9-32-18-44-6-8-8-14-8-24Z"
+                        fill="url(#glassOn)" stroke="#b8ffd8" stroke-width="1.5"/>
+                  <path d="M52 31v40c0 6 3 9 8 9s8-3 8-9V31" fill="none" stroke="#ffffff" stroke-width="2" opacity=".9"/>
+                </g>
+              </svg>
+            </button>
+          </div>
+
+          <div class="cone glow glow--slow" aria-hidden="true"></div>
+
+          <article class="card" aria-label="Sample cohort">
+            <span class="card__glow glow" aria-hidden="true"></span>
+            <span class="card__ring glow" aria-hidden="true"></span>
+
+            <div class="card__head">
+              <span class="tag">Sample cohort</span>
+              <span class="card__week">Week 8 of 8</span>
+            </div>
+            <h2 class="card__title">Marketing analyst intern</h2>
+            <p class="card__sub">Small firm partner · Indiana</p>
+
+            <ul class="rows">
+              <li class="row row--done"><span class="row__mark"></span><span class="row__name">Skills training</span><span class="row__when">Weeks 1 to 3</span></li>
+              <li class="row row--done"><span class="row__mark"></span><span class="row__name">Company project</span><span class="row__when">Weeks 4 to 7</span></li>
+              <li class="row row--live"><span class="row__mark"></span><span class="row__name">Final selection</span><span class="row__when">Week 8</span></li>
+            </ul>
+
+            <div class="seats" aria-hidden="true">
+              <span class="seat"></span><span class="seat"></span><span class="seat seat--hired"></span>
+              <span class="seat"></span><span class="seat"></span><span class="seat"></span>
+              <span class="seat seat--hired"></span><span class="seat"></span><span class="seat"></span><span class="seat"></span>
+            </div>
+            <p class="card__foot"><strong>2 of 10</strong> students hired, by contract</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="problem" id="problem">
+      <div class="wrap">
+        <p class="kicker">The problem</p>
+        <h2 class="section-title">Most students are applying in the dark.</h2>
+        <p class="section-lede">And most small firms can't spare the time to find and train them.</p>
+
+        <div class="stats">
+          <div class="stat">
+            <p class="stat__num">109</p>
+            <p class="stat__text">applications per internship posting on Handshake in 2025, nearly double the year before.</p>
+            <p class="stat__src">Kelly Services, Handshake data</p>
+          </div>
+          <div class="stat">
+            <p class="stat__num">30%</p>
+            <p class="stat__text">how much more likely small businesses are than large employers to say they won't hire recent graduates in 2026.</p>
+            <p class="stat__src">Drexel 2026 College Hiring Outlook</p>
+          </div>
+          <div class="stat">
+            <p class="stat__num">19%</p>
+            <p class="stat__text">of graduates say it's a good time to find a quality job, down from over 70% in 2022.</p>
+            <p class="stat__src">Kelly Services briefing</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="how__glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="kicker">How it works</p>
+        <h2 class="section-title">Eight weeks from first lesson to a hire.</h2>
+        <p class="section-lede">The company commits before the program starts, so the path ends somewhere.</p>
+
+        <ol class="track">
+          <span class="track__line" aria-hidden="true"><span class="track__fill"></span></span>
+
+          <li class="step">
+            <span class="step__node" aria-hidden="true"></span>
+            <p class="step__when">Week −4</p>
+            <h3 class="step__name">Contract signed</h3>
+            <p class="step__text">A company commits to hire 1 to 2 interns from the cohort.</p>
+          </li>
+          <li class="step">
+            <span class="step__node" aria-hidden="true"></span>
+            <p class="step__when">Weeks −3 to −1</p>
+            <h3 class="step__name">Course built</h3>
+            <p class="step__text">We design a role-specific course and project brief with the company.</p>
+          </li>
+          <li class="step">
+            <span class="step__node" aria-hidden="true"></span>
+            <p class="step__when">Weeks 1 to 3</p>
+            <h3 class="step__name">Skills training</h3>
+            <p class="step__text">About 10 students learn the skills the role needs.</p>
+          </li>
+          <li class="step">
+            <span class="step__node" aria-hidden="true"></span>
+            <p class="step__when">Weeks 4 to 7</p>
+            <h3 class="step__name">Company project</h3>
+            <p class="step__text">Students work on the company's real project, with weekly check-ins.</p>
+          </li>
+          <li class="step step--final">
+            <span class="step__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2.5a6.5 6.5 0 0 0-3.9 11.7c.6.5.9 1.1.9 1.8v.5h6V16c0-.7.3-1.3.9-1.8A6.5 6.5 0 0 0 12 2.5Z" fill="currentColor"/><path d="M9.5 19h5M10.5 21.5h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
+            </span>
+            <p class="step__when">Week 8</p>
+            <h3 class="step__name">Green light</h3>
+            <p class="step__text">Students present their work. The company picks its 1 to 2 interns.</p>
+          </li>
+        </ol>
+
+        <p class="how__note">Students who aren't picked still finish with a portfolio project, a company reference, and a certificate.</p>
+      </div>
+    </section>
+
+    <section class="band who" id="who">
+      <div class="wrap">
+        <p class="kicker">Who it's for</p>
+        <h2 class="section-title">One program, built for both sides.</h2>
+        <p class="section-lede">Students get a path that ends in a hire. Companies see real work before they decide.</p>
+
+        <div class="duo">
+          <article class="side" id="students">
+            <p class="side__tag">For students</p>
+            <h3 class="side__title">Show your work instead of sending another résumé.</h3>
+            <ul class="ticks">
+              <li>A role-specific course, built with the company that's hiring</li>
+              <li>A real company project for your portfolio</li>
+              <li>Weekly check-ins with the company's team, with some in-person time</li>
+              <li>A company reference and a certificate, whether or not you're picked</li>
+            </ul>
+            <p class="side__meta">Sophomores to seniors · $400 per program, paid by you or your university</p>
+            <a class="btn btn--primary" href="#apply">Apply as a student</a>
+          </article>
+
+          <article class="side" id="companies">
+            <p class="side__tag">For companies</p>
+            <h3 class="side__title">Hire juniors you've already seen work.</h3>
+            <ul class="ticks">
+              <li>About 10 students trained for the role you need</li>
+              <li>Six weeks to evaluate them on your own project</li>
+              <li>$1,000 per cohort for your team's time</li>
+              <li>About 1 to 2 hours a week from your staff</li>
+            </ul>
+            <p class="side__meta">Small and mid-size firms, 20 to 500 employees · No cost to join</p>
+            <a class="btn btn--ghost" href="#apply">Partner as a company</a>
+          </article>
+        </div>
+
+        <div class="strip">
+          <p><strong>University career centers</strong> can fund seats for their students and report more placements.</p>
+          <a class="strip__link" href="#apply">Talk to us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band predictor" id="predictor">
+      <div class="predictor__glow" aria-hidden="true"></div>
+      <div class="wrap predictor__inner">
+        <div>
+          <p class="kicker">Predictor</p>
+          <h2 class="section-title">See what turns the light on.</h2>
+          <p class="section-lede">Our model estimates a student's chance of being placed and shows which skills and experiences matter most.</p>
+
+          <ul class="uses">
+            <li><strong>Course design</strong><span>The factors that raise hiring odds become what each course teaches.</span></li>
+            <li><strong>Student screening</strong><span>It helps us pick students most likely to succeed in a cohort.</span></li>
+            <li><strong>Later, with our own cohort data</strong><span>It predicts which students will succeed as interns.</span></li>
+          </ul>
+        </div>
+
+        <div class="panel panel--predict">
+          <div class="panel__head">
+            <h3 class="panel__title">Hiring odds preview</h3>
+            <span class="tag">Demo control</span>
+          </div>
+          <p class="panel__sub">Not a real prediction. The team's model will set this value.</p>
+
+          <div class="predict">
+            <div class="predict__lamp" aria-hidden="true">
+              <span class="predict__halo" id="p-halo"></span>
+              <svg viewBox="0 0 120 150">
+                <rect x="42" y="0" width="36" height="30" rx="5" fill="url(#socket)"/>
+                <path d="M42 9h36M42 16h36M42 23h36" stroke="#0b100e" stroke-width="1.5"/>
+                <path d="M40 30c0 10-2 16-8 24-9 12-18 24-18 44 0 26 20 48 46 48s46-22 46-48c0-20-9-32-18-44-6-8-8-14-8-24Z" fill="rgba(255,255,255,.035)" stroke="rgba(255,255,255,.26)" stroke-width="1.5"/>
+                <g id="p-on">
+                  <path d="M40 30c0 10-2 16-8 24-9 12-18 24-18 44 0 26 20 48 46 48s46-22 46-48c0-20-9-32-18-44-6-8-8-14-8-24Z" fill="url(#glassOn)" stroke="#b8ffd8" stroke-width="1.5"/>
+                  <path d="M52 31v40c0 6 3 9 8 9s8-3 8-9V31" fill="none" stroke="#ffffff" stroke-width="2" opacity=".9"/>
+                </g>
+              </svg>
+            </div>
+            <div class="predict__body">
+              <p class="predict__value"><span id="p-value">62</span>%</p>
+              <p class="predict__level" id="p-level">Getting brighter</p>
+              <label class="predict__label" for="p-range">Example value</label>
+              <input id="p-range" type="range" min="0" max="100" step="1" value="62">
+            </div>
+          </div>
+
+          <p class="inputs__label">Planned inputs</p>
+          <ul class="inputs">
+            <li>GPA</li><li>Major</li><li>Prior internship or work experience</li><li>Skills scores</li>
+          </ul>
+          <p class="note">The model is in progress. Lower odds will dim the light and point to what to work on.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band compare" id="compare">
+      <div class="wrap">
+        <p class="kicker">Why GreenLight</p>
+        <h2 class="section-title">Mentors give advice. Projects give experience. We give a contracted hire.</h2>
+
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Comparison with other programs">
+          <table class="cmp">
+            <thead>
+              <tr><th scope="col">Program</th><th scope="col">What it is</th><th scope="col">Price to student</th><th scope="col">Contracted hire</th></tr>
+            </thead>
+            <tbody>
+              <tr class="cmp__us">
+                <th scope="row">GreenLight</th>
+                <td>6 to 8 week course and real company project</td>
+                <td>$400 per program</td>
+                <td><span class="yes"><span class="mark mark--done"><svg><use href="#i-check"/></svg></span>Yes, 1 to 2 per cohort</span></td>
+              </tr>
+              <tr><th scope="row">Extern</th><td>8 to 12 week projects with real companies</td><td>$10 per month</td><td><span class="no">No</span></td></tr>
+              <tr><th scope="row">Braven</th><td>Career course with a 5-week employer capstone</td><td>Free (credit or stipend)</td><td><span class="no">No</span></td></tr>
+              <tr><th scope="row">Riipen</th><td>Employer projects inside university courses</td><td>Free (course credit)</td><td><span class="no">No</span></td></tr>
+              <tr><th scope="row">Parker Dewey</th><td>Paid micro-internships of 5 to 40 hours</td><td>Free (students get paid)</td><td><span class="no">No</span></td></tr>
+              <tr><th scope="row">Forage</th><td>Self-paced, company-branded job simulations</td><td>Free</td><td><span class="no">No</span></td></tr>
+              <tr><th scope="row">MentorCruise</th><td>Paid monthly mentorship subscription</td><td>$120 to $450 per month</td><td><span class="no">No</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fineprint">Based on each program's public pages, collected in our market research. Details may have changed.</p>
+      </div>
+    </section>
+
+    <section class="band pricing" id="pricing">
+      <div class="wrap">
+        <p class="kicker">Pricing</p>
+        <h2 class="section-title">Students pay once. Companies get paid.</h2>
+
+        <div class="duo">
+          <article class="price">
+            <p class="side__tag">Students</p>
+            <p class="price__num">$400</p>
+            <p class="price__unit">per program, one time</p>
+            <ul class="ticks">
+              <li>Role-specific course and a real company project</li>
+              <li>The company is under contract to hire 1 to 2 students from your cohort</li>
+              <li>Portfolio project, company reference, and certificate for everyone</li>
+              <li>Paid by you or by your university</li>
+            </ul>
+          </article>
+          <article class="price">
+            <p class="side__tag">Companies</p>
+            <p class="price__num">+$1,000</p>
+            <p class="price__unit">paid to you per cohort</p>
+            <ul class="ticks">
+              <li>$500 at kickoff, $500 after you make your hires</li>
+              <li>Covers your team's time for course design and mentoring</li>
+              <li>You commit to hiring 1 to 2 interns from the cohort</li>
+              <li>No fee to join</li>
+            </ul>
+          </article>
+        </div>
+        <p class="fineprint">These prices are being tested and may change before launch.</p>
+      </div>
+    </section>
+
+    <section class="band faq" id="faq">
+      <div class="wrap faq__inner">
+        <div>
+          <p class="kicker">FAQ</p>
+          <h2 class="section-title">Questions, answered straight.</h2>
+        </div>
+        <div class="qa">
+          <details>
+            <summary>Is a job guaranteed?</summary>
+            <p>No. What's contracted is that the partner company hires 1 to 2 interns from each cohort of about 10 students. Everyone else finishes with a portfolio project, a company reference, and a certificate.</p>
+          </details>
+          <details>
+            <summary>What happens if the company doesn't hire anyone?</summary>
+            <p>The company gives up the second half of its payment and pays a contract penalty, and students get a partial refund. The exact terms are still being finalized.</p>
+          </details>
+          <details>
+            <summary>Who pays the $400?</summary>
+            <p>Either the student or their university. Some university career centers fund seats for their students.</p>
+          </details>
+          <details>
+            <summary>Why do companies get paid?</summary>
+            <p>The $1,000 covers about 12 to 16 hours of staff time for designing the course and mentoring students. It's paid in two halves, so a company can't collect the full amount without hiring.</p>
+          </details>
+          <details>
+            <summary>Is the program online or in person?</summary>
+            <p>Students work on the project with regular check-ins from the company's team, including at least some in-person time.</p>
+          </details>
+          <details>
+            <summary>Who can apply?</summary>
+            <p>College students from sophomores to seniors. We're starting with DePauw students and small firms in Indiana.</p>
+          </details>
+          <details>
+            <summary>How is my data used?</summary>
+            <p>We collect only the data you consent to share. Student records are sensitive, so they're handled with FERPA in mind.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" id="apply">
+      <div class="closing__glow" aria-hidden="true"></div>
+      <div class="wrap closing__inner">
+        <h2 class="closing__title">Ready for your <span class="h1__lit">green light?</span></h2>
+        <div class="cta cta--center">
+          <a class="btn btn--primary" href="#apply">Apply as a student</a>
+          <a class="btn btn--ghost" href="#apply">Partner as a company</a>
+        </div>
+        <p class="closing__note">Applications aren't open yet. This page is a design draft.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer footer--full">
+    <div class="wrap footer__grid">
+      <div>
+        <a class="logo" href="#top">
+          <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.5a6.5 6.5 0 0 0-3.9 11.7c.6.5.9 1.1.9 1.8v.5h6V16c0-.7.3-1.3.9-1.8A6.5 6.5 0 0 0 12 2.5Z" fill="currentColor"/>
+            <path d="M9.5 19h5M10.5 21.5h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          </svg>
+          <span>GreenLight</span>
+        </a>
+        <p class="footer__line">Hiring programs that connect college students with small and mid-size firms.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#how">How it works</a>
+        <a href="#who">Who it's for</a>
+        <a href="#predictor">Predictor</a>
+        <a href="#compare">Why GreenLight</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+    <div class="wrap footer__inner footer__base">
+      <span>Design draft · Figures from the team's business plan sources</span>
+      <a href="states.html">Status colors draft</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="states.js"></script>
+</body>
+</html>
