@@ -40,3 +40,25 @@
 .auth { display: grid; justify-items: center; }
 .auth__panel { width: min(480px, 100%); }
 .auth__title { font-size: 24px; }
+
+.team { margin-top: 64px; }
+.team__title { font-size: 21px; font-weight: 600; letter-spacing: -0.02em; }
+.team__grid { margin-top: 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.member {
+  padding: 28px 26px 26px; border-radius: 22px;
+  background: linear-gradient(180deg, rgba(14, 22, 18, 0.9), rgba(7, 11, 9, 0.9));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.member__mark {
+  display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%;
+  font-size: 16px; font-weight: 600; letter-spacing: 0.02em; color: #b9ffd7;
+  border: 1.5px solid rgba(var(--glow), 0.45); background: rgba(var(--glow), 0.08);
+}
+.member__name { margin-top: 20px; font-size: 21px; font-weight: 600; letter-spacing: -0.02em; }
+.member__role { margin-top: 4px; font-size: 14.5px; color: #7fd6a6; }
+.member__text { margin-top: 14px; font-size: 15.5px; color: var(--muted); }
+@media (max-width: 960px) {
+  .team { margin-top: 48px; }
+  .team__grid { grid-template-columns: minmax(0, 1fr); }
+}
+.team__soon { margin-top: 12px; font-size: 16px; color: var(--muted); }

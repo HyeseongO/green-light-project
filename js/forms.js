@@ -9,12 +9,13 @@
 
   // Returns '' when the field is fine, or the message to show.
   function problem(el, form) {
+    if (el.closest('[hidden]')) return ''; // fields in a hidden block don't apply
     var rule = el.dataset.rule;
     var v = el.value.trim();
     if (rule === 'checked') return el.checked ? '' : el.dataset.msg;
     if (rule === 'email') return emailShape.test(v) ? '' : el.dataset.msg;
     if (rule === 'edu') return eduShape.test(v) ? '' : el.dataset.msg;
-    if (rule === 'password') return el.value.length >= 8 ? '' : el.dataset.msg;
+    if (rule === 'password') return el.value.length >= 8 && /[^A-Za-z0-9\s]/.test(el.value) ? '' : el.dataset.msg;
     if (rule === 'account-email') {
       if (!emailShape.test(v)) return el.dataset.msg;
       // Students can only sign up with a school (.edu) email.
@@ -60,6 +61,17 @@
       });
     });
 
+    // "Other" in a select reveals a field to type your own answer.
+    Array.prototype.forEach.call(form.querySelectorAll('select[data-other]'), function (sel) {
+      var extra = document.getElementById(sel.dataset.other);
+      function sync() { extra.hidden = sel.value !== 'other'; }
+      sel.addEventListener('change', function () {
+        sync();
+        if (!extra.hidden) extra.querySelector('input').focus();
+      });
+      form.addEventListener('reset', function () { setTimeout(sync, 0); });
+    });
+
     // Sign-up: the email label, example and hint follow the account type.
     var radios = form.querySelectorAll('input[name="account"]');
     Array.prototype.forEach.call(radios, function (radio) {
@@ -91,6 +103,7 @@
       var rows = type ? [['Account type', type === 'student' ? 'Student' : 'Company']] : [];
       fields.forEach(function (el) {
         if (el.type === 'checkbox' || el.type === 'password' || el.tagName === 'TEXTAREA') return;
+        if (el.closest('[hidden]') || el.value === 'other') return;
         rows.push([labelFor(el), el.value.trim()]);
       });
       rows.forEach(function (r) {
