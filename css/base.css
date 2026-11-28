@@ -334,3 +334,4 @@ a:focus-visible, button:focus-visible, input[type="checkbox"]:focus-visible, inp
   padding: 10px 16px; border-radius: 10px; background: var(--green); color: #032312; font-weight: 600;
 }
 .skip:focus { top: 12px; }
+.nav__links a[aria-current="page"] { color: var(--text); }
