@@ -27,7 +27,7 @@
 .stats-row__text { margin-top: 8px; font-size: 14px; color: var(--muted); }
 
 .form__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.field input::placeholder, .field textarea::placeholder { color: #5f6964; }
+.field input::placeholder, .field textarea::placeholder { color: var(--dim); opacity: 1; }
 .field textarea {
   width: 100%; padding: 12px 14px; border-radius: 12px; resize: vertical; min-height: 104px;
   border: 1px solid rgba(255, 255, 255, 0.13); background: rgba(255, 255, 255, 0.04);
@@ -83,4 +83,4 @@
 .choice__opt input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
 .choice__opt span { display: grid; place-items: center; height: 46px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.13); background: rgba(255, 255, 255, 0.04); font-size: 15.5px; color: var(--muted); }
 .choice__opt input:checked + span { border-color: var(--green); color: var(--text); background: rgba(var(--glow), 0.08); }
-.choice__opt input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--glow), 0.2); }
+.choice__opt input:focus-visible + span { outline: 2px solid var(--green); outline-offset: 2px; }

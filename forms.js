@@ -27,14 +27,16 @@
   function paint(el, msg) {
     var wrap = el.closest('.field');
     var err = document.getElementById(el.id + '-err');
+    var hint = wrap.querySelector('.field__hint:not([hidden])');
     wrap.classList.toggle('is-error', Boolean(msg));
     if (!msg) {
       el.removeAttribute('aria-invalid');
-      el.removeAttribute('aria-describedby');
+      if (hint) el.setAttribute('aria-describedby', hint.id);
+      else el.removeAttribute('aria-describedby');
       err.hidden = true;
     } else {
       el.setAttribute('aria-invalid', 'true');
-      el.setAttribute('aria-describedby', err.id);
+      el.setAttribute('aria-describedby', hint ? hint.id + ' ' + err.id : err.id);
       err.querySelector('span').textContent = msg;
       err.hidden = false;
     }
@@ -52,6 +54,7 @@
     var fields = Array.prototype.slice.call(form.querySelectorAll('[data-rule]'));
 
     fields.forEach(function (el) {
+      el.setAttribute('aria-required', 'true');
       el.addEventListener(el.type === 'checkbox' || el.tagName === 'SELECT' ? 'change' : 'input', function () {
         if (el.closest('.field').classList.contains('is-error') && !problem(el, form)) paint(el, '');
       });
@@ -68,7 +71,7 @@
         label.textContent = label.dataset[type === 'student' ? 'labelStudent' : 'labelCompany'];
         email.placeholder = email.dataset[type === 'student' ? 'phStudent' : 'phCompany'];
         if (hint) hint.hidden = type !== 'student';
-        if (email.closest('.field').classList.contains('is-error')) paint(email, problem(email, form));
+        paint(email, email.closest('.field').classList.contains('is-error') ? problem(email, form) : '');
       });
     });
 

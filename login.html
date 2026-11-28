@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="pages.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-check" viewBox="0 0 16 16"><path d="M3.5 8.4l3 3 6-6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -43,7 +44,7 @@
     </div>
   </header>
 
-  <main class="sheet page">
+  <main class="sheet page" id="main">
     <div class="page__glow" aria-hidden="true"></div>
     <div class="wrap page__inner">
       <div class="auth">
@@ -96,7 +97,7 @@
               </div>
               <div class="field">
                 <label for="s-email" data-label-student="School email" data-label-company="Work email">School email</label>
-                <input id="s-email" name="s-email" type="email" autocomplete="off" placeholder="name@depauw.edu" data-ph-student="name@depauw.edu" data-ph-company="name@company.com" data-rule="account-email" data-msg="Enter a full email address." data-msg-edu="Students sign up with a school email that ends in .edu, like name@depauw.edu.">
+                <input id="s-email" name="s-email" type="email" autocomplete="off" placeholder="name@depauw.edu" data-ph-student="name@depauw.edu" data-ph-company="name@company.com" data-rule="account-email" data-msg="Enter a full email address." aria-describedby="s-email-hint" data-msg-edu="Students sign up with a school email that ends in .edu, like name@depauw.edu.">
                 <p class="field__hint" id="s-email-hint">Students need a school email ending in .edu.</p>
                 <p class="field__error" id="s-email-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
               </div>

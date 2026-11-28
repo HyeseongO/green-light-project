@@ -4,7 +4,7 @@
   --line: rgba(255, 255, 255, 0.09);
   --text: #f3f6f4;
   --muted: #a3ada8;
-  --dim: #6a746f;
+  --dim: #848e89;
   --green: #3dff94;
   --green-strong: #17d974;
   --glow: 61, 255, 148;
@@ -227,7 +227,7 @@ h1 {
 .stat { padding: 28px 26px 24px; border-radius: var(--radius); border: 1px solid rgba(255, 255, 255, 0.07); background: rgba(255, 255, 255, 0.018); }
 .stat__num { font-size: clamp(48px, 5vw, 66px); font-weight: 600; letter-spacing: -0.045em; line-height: 1; color: #88928d; }
 .stat__text { margin-top: 18px; font-size: 16px; color: #99a39e; }
-.stat__src { margin-top: 16px; font-size: 13px; color: #5b6560; }
+.stat__src { margin-top: 16px; font-size: 13px; color: var(--dim); }
 
 .how { position: relative; padding: 120px 0 110px; --p: 0; overflow: hidden; border-top: 1px solid rgba(255, 255, 255, 0.05); }
 .how__glow {
@@ -259,7 +259,7 @@ h1 {
 .step__node svg { width: 19px; height: 19px; }
 .step__when { margin-top: 20px; font-size: 13.5px; color: var(--dim); }
 .step__name { margin-top: 6px; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; color: #8d9792; transition: color 0.3s ease; }
-.step__text { margin-top: 8px; font-size: 15px; color: #6f7974; transition: color 0.3s ease; padding-right: 6px; }
+.step__text { margin-top: 8px; font-size: 15px; color: #7a847f; transition: color 0.3s ease; padding-right: 6px; }
 
 .step.is-on .step__node { border-color: rgba(var(--glow), 0.7); background: #0d1a13; }
 .step.is-on .step__node::after { background: var(--green); box-shadow: 0 0 10px rgba(var(--glow), 0.9); }
@@ -324,3 +324,13 @@ h1 {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+a:focus-visible, button:focus-visible, input[type="checkbox"]:focus-visible, input[type="range"]:focus-visible {
+  outline: 2px solid var(--green); outline-offset: 3px; border-radius: 4px;
+}
+.btn:focus-visible { border-radius: 999px; }
+.skip {
+  position: fixed; left: 16px; top: -60px; z-index: 100;
+  padding: 10px 16px; border-radius: 10px; background: var(--green); color: #032312; font-weight: 600;
+}
+.skip:focus { top: 12px; }
