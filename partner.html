@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Partner as a company — GreenLight</title>
+  <meta name="description" content="Partner with GreenLight: we build a course around the role you need, pay you for your time, and you hire your best 1 to 2 students.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="states.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-check" viewBox="0 0 16 16"><path d="M3.5 8.4l3 3 6-6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.6v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="logo" href="index.html" aria-label="GreenLight home">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.5a6.5 6.5 0 0 0-3.9 11.7c.6.5.9 1.1.9 1.8v.5h6V16c0-.7.3-1.3.9-1.8A6.5 6.5 0 0 0 12 2.5Z" fill="currentColor"/>
+          <path d="M9.5 19h5M10.5 21.5h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>GreenLight</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#predictor">Predictor</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__back" href="apply.html">For students</a>
+        <a class="nav__login" href="login.html">Log in</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="sheet page">
+    <div class="page__glow" aria-hidden="true"></div>
+    <div class="wrap page__inner">
+      <div class="page__grid">
+        <div class="page__copy">
+          <p class="kicker">For companies</p>
+          <h1 class="sheet__title">Hire interns you've already seen work.</h1>
+          <p class="section-lede">Tell us the role you need. We build a 6 to 8 week course and project around it with you, pay you for your time, and you hire your best 1 to 2 students at the end.</p>
+
+          <div class="stats-row">
+            <div><p class="stats-row__num">$1,000</p><p class="stats-row__text">paid to you per cohort: half at kickoff, half after you make your hires</p></div>
+            <div><p class="stats-row__num">1 to 2 hrs</p><p class="stats-row__text">of staff time a week for course design, check-ins and final reviews</p></div>
+            <div><p class="stats-row__num">~10</p><p class="stats-row__text">screened students, trained for your role before you pick</p></div>
+          </div>
+
+          <ol class="path" aria-label="How a partnership runs">
+            <li><strong>Sign the partnership</strong><span>Four weeks before the program, you commit to hire 1 to 2 interns and we define the role and project together.</span></li>
+            <li><strong>Build the course</strong><span>Our team prepares the lessons and the project brief with your input.</span></li>
+            <li><strong>Skills training</strong><span>Weeks 1 to 3. We teach the role-specific skills.</span></li>
+            <li><strong>Your project</strong><span>Weeks 4 to 7. Students work on your real business problem, with a weekly check-in from your team.</span></li>
+            <li><strong>Final selection</strong><span>Week 8. Students present their work and you pick your interns.</span></li>
+          </ol>
+        </div>
+
+        <section class="panel page__form">
+          <div class="panel__head">
+            <h2 class="panel__title">Tell us what you need</h2>
+            <span class="tag">Demo form</span>
+          </div>
+          <p class="panel__sub">A short project brief. Nothing is sent or saved.</p>
+
+          <form class="form" id="partner-form" data-demo-form novalidate>
+            <div class="field">
+              <label for="company">Company name</label>
+              <input id="company" name="company" type="text" autocomplete="organization" placeholder="" data-rule="required" data-msg="Enter your company name.">
+              <p class="field__error" id="company-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+            </div>
+            <div class="form__row">
+            <div class="field">
+              <label for="contact">Your name</label>
+              <input id="contact" name="contact" type="text" autocomplete="name" placeholder="" data-rule="required" data-msg="Enter your name.">
+              <p class="field__error" id="contact-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+            </div>
+            <div class="field">
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="name@company.com" data-rule="email" data-msg="That email is missing its ending. Try name@company.com.">
+              <p class="field__error" id="email-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+            </div>
+            </div>
+            <div class="form__row">
+            <div class="field">
+              <label for="size">Company size</label>
+              <select id="size" name="size" data-rule="required" data-msg="Choose your company size.">
+                <option value="">Choose a size</option>
+                <option>Under 20 employees</option>
+                <option>20 to 100 employees</option>
+                <option>101 to 500 employees</option>
+                <option>More than 500 employees</option>
+              </select>
+              <p class="field__error" id="size-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+            </div>
+            <div class="field">
+              <label for="location">City and state</label>
+              <input id="location" name="location" type="text" autocomplete="off" placeholder="Greencastle, IN" data-rule="required" data-msg="Enter your city and state.">
+              <p class="field__error" id="location-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+            </div>
+            </div>
+            <div class="field">
+              <label for="role">Role you need</label>
+              <input id="role" name="role" type="text" autocomplete="off" placeholder="Marketing analyst intern" data-rule="required" data-msg="Enter the role you want to hire for.">
+              <p class="field__error" id="role-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+            </div>
+            <div class="field">
+              <label for="problem">One real business problem you want solved</label>
+              <textarea id="problem" name="problem" rows="4" placeholder="For example: we don't know which of our marketing channels bring repeat customers." data-rule="required" data-msg="Describe the problem students would work on."></textarea>
+              <p class="field__error" id="problem-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+            </div>
+            <div class="field">
+              <label for="hires">Interns you'd commit to hire</label>
+              <select id="hires" name="hires" data-rule="required" data-msg="Choose how many interns you'd hire.">
+                <option value="">Choose a number</option>
+                <option>1 intern</option>
+                <option>2 interns</option>
+              </select>
+              <p class="field__error" id="hires-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+            </div>
+            <div class="field field--check">
+              <label class="check" for="consent">
+                <input id="consent" name="consent" type="checkbox" data-rule="checked" data-msg="Tick the box to continue.">
+                <span>I agree that GreenLight may use these answers to follow up about a partnership.</span>
+              </label>
+              <p class="field__error" id="consent-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+            </div>
+            <button class="btn btn--primary form__submit" type="submit">Send project brief</button>
+          </form>
+
+          <div class="done" role="status" tabindex="-1" hidden>
+            <span class="mark mark--done done__mark"><svg><use href="#i-check"/></svg></span>
+            <h3 class="done__title">Project brief received.</h3>
+            <p class="done__text">This is a demo, so nothing was sent or saved. When applications open, this is where you'd see what happens next.</p>
+            <dl class="facts done__facts"></dl>
+            <button class="btn btn--ghost done__again" type="button">Send another brief</button>
+          </div>
+        </section>
+      </div>
+
+      <section class="page__more">
+        <div class="duo">
+          <article class="side">
+            <p class="side__tag">The contract</p>
+            <h2 class="side__title">What the partnership contract covers</h2>
+            <ul class="ticks">
+              <li>The number of hires you commit to (1 to 2)</li>
+              <li>Your payment: $1,000 per cohort, half at kickoff and half after the hires</li>
+              <li>Internship terms: pay, length and start date</li>
+              <li>The staff time you give, about 1 to 2 hours a week</li>
+              <li>What happens if you don't hire: you give up the second half of the payment, and a penalty and student refund apply</li>
+              <li>Who owns the project work students produce</li>
+            </ul>
+            <p class="side__meta">Penalty and refund amounts are still being defined.</p>
+          </article>
+          <article class="side">
+            <p class="side__tag">Who it's for</p>
+            <h2 class="side__title">Small and mid-size firms with no time to train juniors</h2>
+            <ul class="ticks">
+              <li>Firms with 20 to 500 employees</li>
+              <li>Hiring for business, finance, marketing or data roles</li>
+              <li>Starting with firms in Indiana, working with DePauw students</li>
+              <li>No cost to join: students or their university pay the program fee</li>
+            </ul>
+            <p class="side__meta">You get six weeks to evaluate candidates on real work before you decide.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>GreenLight · Hiring programs that connect college students with small and mid-size firms.</span>
+      <span class="footer__pair"><a href="contact.html">Talk to us</a><a href="index.html">Back to the home page</a></span>
+    </div>
+  </footer>
+
+  <script src="forms.js"></script>
+</body>
+</html>

@@ -45,8 +45,8 @@
         <a href="#faq">FAQ</a>
       </nav>
       <div class="nav__actions">
-        <a class="nav__login" href="#apply">Log in</a>
-        <a class="btn btn--primary btn--sm" href="#apply">Apply</a>
+        <a class="nav__login" href="login.html">Log in</a>
+        <a class="btn btn--primary btn--sm" href="apply.html">Apply</a>
       </div>
     </div>
   </header>
@@ -69,7 +69,7 @@
             as interns.
           </p>
           <div class="cta">
-            <a class="btn btn--primary" href="#apply">Apply as a student</a>
+            <a class="btn btn--primary" href="apply.html">Apply as a student</a>
             <a class="btn btn--ghost" href="#companies">Partner as a company</a>
           </div>
           <ul class="facts">
@@ -235,7 +235,7 @@
               <li>A company reference and a certificate, whether or not you're picked</li>
             </ul>
             <p class="side__meta">Sophomores to seniors · $400 per program, paid by you or your university</p>
-            <a class="btn btn--primary" href="#apply">Apply as a student</a>
+            <a class="btn btn--primary" href="apply.html">Apply as a student</a>
           </article>
 
           <article class="side" id="companies">
@@ -248,13 +248,13 @@
               <li>About 1 to 2 hours a week from your staff</li>
             </ul>
             <p class="side__meta">Small and mid-size firms, 20 to 500 employees · No cost to join</p>
-            <a class="btn btn--ghost" href="#apply">Partner as a company</a>
+            <a class="btn btn--ghost" href="partner.html">Partner as a company</a>
           </article>
         </div>
 
         <div class="strip">
           <p><strong>University career centers</strong> can fund seats for their students and report more placements.</p>
-          <a class="strip__link" href="#apply">Talk to us</a>
+          <a class="strip__link" href="contact.html">Talk to us</a>
         </div>
       </div>
     </section>
@@ -265,7 +265,7 @@
         <div>
           <p class="kicker">Predictor</p>
           <h2 class="section-title">See what turns the light on.</h2>
-          <p class="section-lede">Our model estimates a student's chance of being placed and shows which skills and experiences matter most.</p>
+          <p class="section-lede">Our model estimates how likely a recent graduate is to land a full-time, college-level job, and shows which majors and regions start further behind.</p>
 
           <ul class="uses">
             <li><strong>Course design</strong><span>The factors that raise hiring odds become what each course teaches.</span></li>
@@ -277,9 +277,24 @@
         <div class="panel panel--predict">
           <div class="panel__head">
             <h3 class="panel__title">Hiring odds preview</h3>
-            <span class="tag">Demo control</span>
+            <span class="tag">U.S. Census data</span>
           </div>
-          <p class="panel__sub">Not a real prediction. The team's model will set this value.</p>
+          <p class="panel__sub">Pick a major, region and age to see how recent U.S. graduates like you are doing.</p>
+
+          <form class="form form--predict" id="predict-form" novalidate>
+            <div class="field">
+              <label for="p-major">Major</label>
+              <select id="p-major" name="major"></select>
+            </div>
+            <div class="field">
+              <label for="p-region">Region</label>
+              <select id="p-region" name="region"></select>
+            </div>
+            <div class="field">
+              <label for="p-age">Age</label>
+              <select id="p-age" name="age"></select>
+            </div>
+          </form>
 
           <div class="predict">
             <div class="predict__lamp" aria-hidden="true">
@@ -294,19 +309,19 @@
                 </g>
               </svg>
             </div>
-            <div class="predict__body">
-              <p class="predict__value"><span id="p-value">62</span>%</p>
-              <p class="predict__level" id="p-level">Getting brighter</p>
-              <label class="predict__label" for="p-range">Example value</label>
-              <input id="p-range" type="range" min="0" max="100" step="1" value="62">
+            <div class="predict__body" aria-live="polite">
+              <p class="predict__value"><span id="p-value">–</span>%</p>
+              <p class="predict__level" id="p-level">Loading the data</p>
+              <p class="predict__what">of graduates like you work full-time in a college-level job</p>
             </div>
           </div>
 
-          <p class="inputs__label">Planned inputs</p>
-          <ul class="inputs">
-            <li>GPA</li><li>Major</li><li>Prior internship or work experience</li><li>Skills scores</li>
-          </ul>
-          <p class="note">The model is in progress. Lower odds will dim the light and point to what to work on.</p>
+          <dl class="facts">
+            <div><dt>Full-time in any job</dt><dd id="p-fulltime">–</dd></div>
+            <div><dt>Model ranking at this age</dt><dd id="p-rank">–</dd></div>
+            <div><dt>Graduates in this group</dt><dd id="p-sample">–</dd></div>
+          </dl>
+          <p class="note" id="p-note">Rates are for U.S. bachelor's graduates aged 22 to 27 who are not in school. The model uses major, region and age only, so it compares groups and can't judge one person. Nothing you pick is saved or sent.</p>
         </div>
       </div>
     </section>
@@ -418,10 +433,10 @@
       <div class="wrap closing__inner">
         <h2 class="closing__title">Ready for your <span class="h1__lit">green light?</span></h2>
         <div class="cta cta--center">
-          <a class="btn btn--primary" href="#apply">Apply as a student</a>
-          <a class="btn btn--ghost" href="#apply">Partner as a company</a>
+          <a class="btn btn--primary" href="apply.html">Apply as a student</a>
+          <a class="btn btn--ghost" href="partner.html">Partner as a company</a>
         </div>
-        <p class="closing__note">Applications aren't open yet. This page is a design draft.</p>
+        <p class="closing__note">Applications are a demo for now. Nothing you submit is sent or saved.</p>
       </div>
     </section>
 
@@ -456,5 +471,6 @@
 
   <script src="main.js"></script>
   <script src="states.js"></script>
+  <script src="predictor.js"></script>
 </body>
 </html>

@@ -1,0 +1,53 @@
+major,region,college_level_rate,full_time_rate,people_in_sample,small_sample
+Arts and architecture,Midwest,0.45,0.695,507.0,False
+Arts and architecture,Northeast,0.424,0.645,789.0,False
+Arts and architecture,South,0.451,0.694,900.0,False
+Arts and architecture,West,0.408,0.63,881.0,False
+Business,Midwest,0.574,0.861,1869.0,False
+Business,Northeast,0.582,0.861,2149.0,False
+Business,South,0.51,0.84,3555.0,False
+Business,West,0.505,0.791,2032.0,False
+Communications,Midwest,0.517,0.788,531.0,False
+Communications,Northeast,0.481,0.768,621.0,False
+Communications,South,0.507,0.776,974.0,False
+Communications,West,0.413,0.725,693.0,False
+Computer science and math,Midwest,0.702,0.833,580.0,False
+Computer science and math,Northeast,0.673,0.823,942.0,False
+Computer science and math,South,0.653,0.777,1256.0,False
+Computer science and math,West,0.673,0.787,1105.0,False
+Economics,Midwest,0.606,0.836,118.0,False
+Economics,Northeast,0.621,0.857,269.0,False
+Economics,South,0.637,0.871,283.0,False
+Economics,West,0.486,0.754,303.0,False
+Education,Midwest,0.721,0.832,796.0,False
+Education,Northeast,0.656,0.79,381.0,False
+Education,South,0.718,0.797,923.0,False
+Education,West,0.573,0.712,455.0,False
+Engineering,Midwest,0.766,0.886,959.0,False
+Engineering,Northeast,0.716,0.861,925.0,False
+Engineering,South,0.694,0.863,1584.0,False
+Engineering,West,0.676,0.829,1242.0,False
+Health,Midwest,0.682,0.811,903.0,False
+Health,Northeast,0.652,0.798,779.0,False
+Health,South,0.672,0.813,1530.0,False
+Health,West,0.62,0.77,768.0,False
+Humanities,Midwest,0.405,0.701,471.0,False
+Humanities,Northeast,0.403,0.72,604.0,False
+Humanities,South,0.449,0.726,815.0,False
+Humanities,West,0.389,0.663,675.0,False
+Life and physical sciences,Midwest,0.548,0.801,1037.0,False
+Life and physical sciences,Northeast,0.491,0.759,1105.0,False
+Life and physical sciences,South,0.463,0.763,1739.0,False
+Life and physical sciences,West,0.487,0.739,1390.0,False
+Other,Midwest,0.448,0.824,344.0,False
+Other,Northeast,0.326,0.749,269.0,False
+Other,South,0.443,0.804,675.0,False
+Other,West,0.405,0.722,493.0,False
+Psychology,Midwest,0.464,0.7,387.0,False
+Psychology,Northeast,0.488,0.763,555.0,False
+Psychology,South,0.435,0.701,792.0,False
+Psychology,West,0.404,0.661,679.0,False
+Social sciences and policy,Midwest,0.497,0.785,777.0,False
+Social sciences and policy,Northeast,0.443,0.788,964.0,False
+Social sciences and policy,South,0.474,0.793,1723.0,False
+Social sciences and policy,West,0.424,0.724,1199.0,False

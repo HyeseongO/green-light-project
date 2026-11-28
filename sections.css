@@ -132,3 +132,14 @@
   .cmp th, .cmp td { padding: 14px 16px; }
   .side .btn { align-self: stretch; }
 }
+
+.form--predict { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 0.7fr); gap: 12px; }
+.predict__what { margin-top: 8px; font-size: 14px; color: var(--dim); }
+.facts { margin-top: 20px; display: grid; gap: 0; }
+.facts div { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 14.5px; }
+.facts dt { color: var(--muted); }
+.facts dd { color: var(--text); font-weight: 600; white-space: nowrap; }
+@media (max-width: 560px) {
+  .form--predict { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .form--predict .field:first-child { grid-column: 1 / -1; }
+}

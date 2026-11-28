@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Log in — GreenLight</title>
+  <meta name="description" content="Log in or sign up for GreenLight. Students sign up with a school email.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="states.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-check" viewBox="0 0 16 16"><path d="M3.5 8.4l3 3 6-6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.6v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="11.2" r="1" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="logo" href="index.html" aria-label="GreenLight home">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.5a6.5 6.5 0 0 0-3.9 11.7c.6.5.9 1.1.9 1.8v.5h6V16c0-.7.3-1.3.9-1.8A6.5 6.5 0 0 0 12 2.5Z" fill="currentColor"/>
+          <path d="M9.5 19h5M10.5 21.5h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span>GreenLight</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#predictor">Predictor</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__login" href="login.html">Log in</a>
+        <a class="btn btn--primary btn--sm" href="apply.html">Apply</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="sheet page">
+    <div class="page__glow" aria-hidden="true"></div>
+    <div class="wrap page__inner">
+      <div class="auth">
+        <section class="panel auth__panel">
+          <div class="panel__head">
+            <h1 class="panel__title auth__title">Welcome to GreenLight</h1>
+            <span class="tag">Demo</span>
+          </div>
+          <p class="panel__sub">Accounts aren't live yet. Nothing you type is sent or saved.</p>
+
+          <div class="tabs" role="tablist" aria-label="Account">
+            <button class="tabs__tab is-active" type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="pane-login">Log in</button>
+            <button class="tabs__tab" type="button" role="tab" id="tab-signup" aria-selected="false" aria-controls="pane-signup" tabindex="-1">Sign up</button>
+          </div>
+
+          <div class="tabs__pane" id="pane-login" role="tabpanel" aria-labelledby="tab-login" data-form-wrap>
+            <form class="form" id="login-form" data-demo-form novalidate>
+              <div class="field">
+                <label for="l-email">Email</label>
+                <input id="l-email" name="l-email" type="email" autocomplete="off" placeholder="name@depauw.edu" data-rule="email" data-msg="Enter the email you signed up with, like name@depauw.edu.">
+                <p class="field__error" id="l-email-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+              </div>
+              <div class="field">
+                <label for="l-password">Password</label>
+                <input id="l-password" name="l-password" type="password" autocomplete="off" placeholder="" data-rule="required" data-msg="Enter your password.">
+                <p class="field__error" id="l-password-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+              </div>
+              <button class="btn btn--primary form__submit" type="submit">Log in</button>
+            </form>
+            <div class="done" role="status" tabindex="-1" hidden>
+              <span class="mark mark--done done__mark"><svg><use href="#i-check"/></svg></span>
+              <h3 class="done__title">You'd be logged in.</h3>
+              <p class="done__text">This is a demo, so there are no accounts to log in to yet. Nothing was sent or saved.</p>
+              <dl class="facts done__facts"></dl>
+              <button class="btn btn--ghost done__again" type="button">Back to log in</button>
+            </div>
+          </div>
+
+          <div class="tabs__pane" id="pane-signup" role="tabpanel" aria-labelledby="tab-signup" data-form-wrap hidden>
+            <form class="form" id="signup-form" data-demo-form novalidate>
+              <fieldset class="choice">
+                <legend>I'm signing up as</legend>
+                <label class="choice__opt"><input type="radio" name="account" value="student" checked><span>Student</span></label>
+                <label class="choice__opt"><input type="radio" name="account" value="company"><span>Company</span></label>
+              </fieldset>
+              <div class="field">
+                <label for="s-name">Full name</label>
+                <input id="s-name" name="s-name" type="text" autocomplete="off" placeholder="" data-rule="required" data-msg="Enter your full name.">
+                <p class="field__error" id="s-name-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+              </div>
+              <div class="field">
+                <label for="s-email" data-label-student="School email" data-label-company="Work email">School email</label>
+                <input id="s-email" name="s-email" type="email" autocomplete="off" placeholder="name@depauw.edu" data-ph-student="name@depauw.edu" data-ph-company="name@company.com" data-rule="account-email" data-msg="Enter a full email address." data-msg-edu="Students sign up with a school email that ends in .edu, like name@depauw.edu.">
+                <p class="field__hint" id="s-email-hint">Students need a school email ending in .edu.</p>
+                <p class="field__error" id="s-email-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+              </div>
+              <div class="field">
+                <label for="s-password">Password</label>
+                <input id="s-password" name="s-password" type="password" autocomplete="off" placeholder="" data-rule="password" data-msg="Use at least 8 characters.">
+                <p class="field__error" id="s-password-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+              </div>
+              <div class="field field--check">
+                <label class="check" for="s-consent">
+                  <input id="s-consent" name="s-consent" type="checkbox" data-rule="checked" data-msg="Tick the box to continue.">
+                  <span>I agree that GreenLight may use my details to set up my account.</span>
+                </label>
+                <p class="field__error" id="s-consent-err" hidden><svg><use href="#i-alert"/></svg><span></span></p>
+              </div>
+              <button class="btn btn--primary form__submit" type="submit">Create account</button>
+            </form>
+            <div class="done" role="status" tabindex="-1" hidden>
+              <span class="mark mark--done done__mark"><svg><use href="#i-check"/></svg></span>
+              <h3 class="done__title">Your account would be created.</h3>
+              <p class="done__text">This is a demo, so no account was made and nothing was sent or saved.</p>
+              <dl class="facts done__facts"></dl>
+              <button class="btn btn--ghost done__again" type="button">Back to sign up</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>GreenLight · Hiring programs that connect college students with small and mid-size firms.</span>
+      <span class="footer__pair"><a href="contact.html">Talk to us</a><a href="index.html">Back to the home page</a></span>
+    </div>
+  </footer>
+
+  <script src="forms.js"></script>
+</body>
+</html>
