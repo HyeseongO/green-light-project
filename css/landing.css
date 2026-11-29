@@ -13,10 +13,6 @@
 .strip__link:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 .predictor { overflow: hidden; }
-.predictor__glow {
-  position: absolute; inset: 0; pointer-events: none;
-  background: radial-gradient(34% 46% at 76% 50%, rgba(var(--glow), 0.13), transparent 70%), radial-gradient(52% 50% at 76% 50%, rgba(10, 107, 60, 0.28), transparent 72%);
-}
 .predictor__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: 64px; align-items: center; }
 .uses { margin-top: 38px; display: grid; gap: 0; }
 .uses li { padding: 18px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr); gap: 20px; font-size: 16px; }
@@ -102,7 +98,6 @@
 @media (max-width: 960px) {
   .band { padding: 88px 0; }
   .predictor__inner, .faq__inner { grid-template-columns: minmax(0, 1fr); gap: 44px; }
-  .predictor__glow { background: radial-gradient(70% 34% at 50% 74%, rgba(var(--glow), 0.12), transparent 70%); }
   .table-wrap { margin-top: 40px; }
 }
 .footer--full .logo { color: var(--text); }

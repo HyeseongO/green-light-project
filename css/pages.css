@@ -1,8 +1,4 @@
 .page { position: relative; overflow: hidden; }
-.page__glow {
-  position: absolute; inset: 0; pointer-events: none;
-  background: radial-gradient(46% 42% at 76% 30%, rgba(var(--glow), 0.13), transparent 70%);
-}
 .page__inner { position: relative; }
 .page__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr); gap: 64px; align-items: start; }
 .page__copy .ticks { margin-top: 30px; }
