@@ -38,13 +38,15 @@
         </svg>
         <span>GreenLight</span>
       </a>
-      <nav class="nav__links" aria-label="Primary">
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
         <a href="#how">How it works</a>
         <a href="#who">Who it's for</a>
         <a href="#predictor">Predictor</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
         <a href="team.html">Team</a>
+        <a class="nav__extra" href="login.html">Log in</a>
       </nav>
       <div class="nav__actions">
         <a class="nav__login" href="login.html">Log in</a>
@@ -60,7 +62,6 @@
 
       <div class="hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow"><span class="eyebrow__dot"></span>Pilot cohorts · DePauw and Indiana</p>
           <h1>
             Stop applying in the dark.
             <span class="h1__lit">Get the green light.</span>
@@ -72,13 +73,8 @@
           </p>
           <div class="cta">
             <a class="btn btn--primary" href="apply.html">Apply as a student</a>
-            <a class="btn btn--ghost" href="#companies">Partner as a company</a>
+            <a class="btn btn--ghost" href="partner.html">Partner as a company</a>
           </div>
-          <ul class="facts">
-            <li>6 to 8 weeks</li>
-            <li>About 10 students per cohort</li>
-            <li>1 to 2 contracted hires</li>
-          </ul>
         </div>
 
         <div class="stage">
@@ -262,7 +258,6 @@
     </section>
 
     <section class="band predictor" id="predictor">
-      <div class="predictor__glow" aria-hidden="true"></div>
       <div class="wrap predictor__inner">
         <div>
           <p class="kicker">Predictor</p>
@@ -482,6 +477,7 @@
     </div>
   </footer>
 
+  <script src="js/nav.js"></script>
   <script src="js/landing.js"></script>
   <script src="js/predictor.js"></script>
 </body>

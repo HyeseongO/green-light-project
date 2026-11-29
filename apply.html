@@ -30,12 +30,14 @@
         </svg>
         <span>GreenLight</span>
       </a>
-      <nav class="nav__links" aria-label="Primary">
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
         <a href="index.html#how">How it works</a>
         <a href="index.html#predictor">Predictor</a>
         <a href="index.html#pricing">Pricing</a>
         <a href="index.html#faq">FAQ</a>
         <a href="team.html">Team</a>
+        <a class="nav__extra" href="login.html">Log in</a>
       </nav>
       <div class="nav__actions">
         <a class="nav__back" href="partner.html">For companies</a>
@@ -45,7 +47,6 @@
   </header>
 
   <main class="sheet page" id="main">
-    <div class="page__glow" aria-hidden="true"></div>
     <div class="wrap page__inner">
       <div class="page__grid">
         <div class="page__copy">
@@ -187,6 +188,7 @@
     </div>
   </footer>
 
+  <script src="js/nav.js"></script>
   <script src="js/forms.js"></script>
 </body>
 </html>
