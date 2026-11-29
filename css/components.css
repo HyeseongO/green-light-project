@@ -127,7 +127,7 @@
 /* Shared content blocks: cards, tick lists, fact rows */
 .fineprint { margin-top: 22px; font-size: 13.5px; color: var(--dim); }
 .duo { margin-top: 56px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
-.side, .price {
+.side {
   display: flex; flex-direction: column;
   padding: 32px 30px 30px; border-radius: 22px;
   background: linear-gradient(180deg, rgba(14, 22, 18, 0.9), rgba(7, 11, 9, 0.9));
@@ -155,7 +155,7 @@
   .duo { grid-template-columns: minmax(0, 1fr); margin-top: 44px; }
 }
 @media (max-width: 520px) {
-  .side, .price { padding: 26px 22px 24px; }
+  .side { padding: 26px 22px 24px; }
   .side__title { font-size: 24px; }
   .side .btn { align-self: stretch; }
 }
