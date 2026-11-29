@@ -4,11 +4,11 @@
 
   var MODEL_URL = 'data/greenlight_us_model.json';
   var LOOKUP_URL = 'data/greenlight_us_lookup.csv';
-  var AGES = [22, 23, 24, 25, 26, 27];
+  // Age is held at one value. The model has no interaction terms, so the order of majors is the same at every age and in every region.
+  var AGE = 24;
 
   var majorEl = document.getElementById('p-major');
   var regionEl = document.getElementById('p-region');
-  var ageEl = document.getElementById('p-age');
   var on = document.getElementById('p-on');
   var halo = document.getElementById('p-halo');
   var value = document.getElementById('p-value');
@@ -66,7 +66,7 @@
   }
 
   function render() {
-    var major = majorEl.value, region = regionEl.value, age = Number(ageEl.value);
+    var major = majorEl.value, region = regionEl.value, age = AGE;
     var row = lookup[major + '|' + region];
     if (!row) return;
 
@@ -102,7 +102,6 @@
     if (model.major_options.indexOf('Other') > -1) majors.push('Other');
     fill(majorEl, majors, 'Business');
     fill(regionEl, model.region_options, 'Midwest');
-    fill(ageEl, AGES, 22);
     form.addEventListener('change', render);
     render();
   }).catch(fail);

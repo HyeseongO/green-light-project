@@ -281,7 +281,7 @@
             <h3 class="panel__title">Hiring odds preview</h3>
             <span class="tag">U.S. Census data</span>
           </div>
-          <p class="panel__sub">Pick a major, region and age to see how recent U.S. graduates like you are doing.</p>
+          <p class="panel__sub">Pick a major and a region to see how recent U.S. graduates like you are doing.</p>
 
           <form class="form form--predict" id="predict-form" novalidate>
             <div class="field">
@@ -291,10 +291,6 @@
             <div class="field">
               <label for="p-region">Region</label>
               <select id="p-region" name="region"></select>
-            </div>
-            <div class="field">
-              <label for="p-age">Age</label>
-              <select id="p-age" name="age"></select>
             </div>
           </form>
 
@@ -320,10 +316,10 @@
 
           <dl class="facts">
             <div><dt>Full-time in any job</dt><dd id="p-fulltime">–</dd></div>
-            <div><dt>Model ranking at this age</dt><dd id="p-rank">–</dd></div>
+            <div><dt>Model ranking of this major</dt><dd id="p-rank">–</dd></div>
             <div><dt>Graduates in this group</dt><dd id="p-sample">–</dd></div>
           </dl>
-          <p class="note" id="p-note">Rates are for U.S. bachelor's graduates aged 22 to 27 who are not in school. The model uses major, region and age only, so it compares groups and can't judge one person. Nothing you pick is saved or sent.</p>
+          <p class="note" id="p-note">Rates are for U.S. bachelor's graduates aged 22 to 27 who are not in school. The ranking comes from a model that uses major, region and age only, so it compares groups and can't judge one person. Nothing you pick is saved or sent.</p>
         </div>
       </div>
     </section>
