@@ -328,6 +328,16 @@
             <div><dt>Model ranking of this major</dt><dd id="p-rank">–</dd></div>
             <div><dt>Graduates in this group</dt><dd id="p-sample">–</dd></div>
           </dl>
+
+          <div class="model">
+            <h4 class="model__title">How accurate the model is</h4>
+            <dl class="facts">
+              <div><dt>AUC on test data</dt><dd>0.629</dd></div>
+              <div><dt>Balanced accuracy</dt><dd>59.8%</dd></div>
+              <div><dt>Age-only baseline</dt><dd>0.552 AUC, 54.1%</dd></div>
+            </dl>
+            <p class="model__text">An AUC of 0.5 is a coin flip and 1.0 is perfect, so this model is weak. That is why the large number above is the real Census rate for your group, and the model is only used to rank majors.</p>
+          </div>
           <p class="note" id="p-note">Rates are for U.S. bachelor's graduates aged 22 to 27 who are not in school. The ranking comes from a model that uses major, region and age only, so it compares groups and can't judge one person. Nothing you pick is saved or sent.</p>
         </div>
       </div>
