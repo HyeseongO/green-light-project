@@ -8,6 +8,7 @@
   --green: #3dff94;
   --green-strong: #17d974;
   --glow: 61, 255, 148;
+  --zoom: 1; /* page scale; raised on wide screens at the end of this file */
   --nav-h: 68px;
   --hero-pad: 150px;
   --font: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -116,7 +117,7 @@ a { color: inherit; text-decoration: none; }
   outline: 2px solid var(--green); outline-offset: 3px;
 }
 
-.hero { position: relative; min-height: 100svh; padding: var(--hero-pad) 0 var(--sp-88); overflow: hidden; }
+.hero { position: relative; min-height: calc(100svh / var(--zoom)); padding: var(--hero-pad) 0 var(--sp-88); overflow: hidden; }
 .hero__ambient {
   position: absolute; inset: 0; pointer-events: none;
   background:
@@ -293,7 +294,7 @@ h1 {
 .step--final.is-on .step__name { color: var(--green); text-shadow: 0 0 22px rgba(var(--glow), 0.45); }
 .how__note { margin-top: var(--sp-64); padding-top: var(--sp-24); border-top: 1px solid var(--line); max-width: 46em; font-size: var(--fs-15); color: var(--dim); }
 
-.closing { position: relative; min-height: 62vh; display: grid; place-items: center; padding: var(--sp-112) 0; overflow: hidden; border-top: 1px solid var(--line-soft); }
+.closing { position: relative; min-height: calc(62vh / var(--zoom)); display: grid; place-items: center; padding: var(--sp-112) 0; overflow: hidden; border-top: 1px solid var(--line-soft); }
 .closing__glow {
   position: absolute; inset: 0; pointer-events: none;
   background: radial-gradient(40% 46% at 50% 50%, rgba(var(--glow), 0.17), transparent 70%), radial-gradient(64% 50% at 50% 50%, rgba(10, 107, 60, 0.34), transparent 72%);
@@ -371,3 +372,9 @@ a:focus-visible, button:focus-visible, input[type="checkbox"]:focus-visible, inp
 .skip:focus { top: 12px; }
 .nav__links a[aria-current="page"] { color: var(--text); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* Wide screens: scale the whole page up in proportion instead of leaving wide empty margins.
+   Below 1800px nothing changes. */
+html { zoom: var(--zoom); }
+@media (min-width: 1800px) { :root { --zoom: 1.2; } }
+@media (min-width: 2400px) { :root { --zoom: 1.4; } }
