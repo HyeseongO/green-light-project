@@ -13,7 +13,7 @@ This repository is the product website, built as the final project for BUSA 310 
 This is a prototype. Please read it with these limits in mind.
 
 - **The forms are demos.** Apply, Partner, Log in and Talk to us check what you type, but nothing is sent or saved. There is no server and no database.
-- **Prices are not final.** The $400 student fee and the $1,000 company payment are being tested and may change.
+- **Prices are not final.** The $400 per-student fee paid by universities and the $1,000 company payment are being tested and may change.
 - **No cohort has run yet.** The cohort shown in the hero is a sample.
 
 ## Pages
