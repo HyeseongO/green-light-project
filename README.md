@@ -46,8 +46,8 @@ The "Hiring odds preview" on the home page lets a visitor pick a major and a reg
 
 | Measure | Logistic regression | Age-only baseline |
 |---|---|---|
-| AUC on test data | 0.629 | 0.552 |
-| Balanced accuracy | 59.8% | 54.1% |
+| AUC on test data | 0.636 | 0.551 |
+| Balanced accuracy | 60.2% | 53.8% |
 
 An AUC of 0.5 is a coin flip and 1.0 is perfect, so this model is weak. Major, region and age alone do not say much about one person, which is why the site shows real group rates and uses the model only for ranking.
 
